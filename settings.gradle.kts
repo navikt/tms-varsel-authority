@@ -33,7 +33,7 @@ dependencyResolutionManagement {
     }
     versionCatalogs {
         create("managed") {
-            from("no.nav.tms:tms-dependency-admin:20261105.14.1")
+            from("no.nav.tms:tms-dependency-admin:20261126.18.1")
         }
     }
 }
