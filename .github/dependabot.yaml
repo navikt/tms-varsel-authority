@@ -6,6 +6,22 @@ registries:
     url: https://github-package-registry-mirror.gc.nav.no/cached/maven-release
 
 updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      time: "08:00"
+      timezone: "Europe/Oslo"
+    groups:
+      github:
+        patterns:
+          - "*"
+    cooldown:
+      default-days: 3
+    labels:
+      - github-actions
+      - tms-backend
+
   - package-ecosystem: "gradle"
     directory: "/"
     registries:
@@ -15,22 +31,17 @@ updates:
       time: "08:00"
       timezone: "Europe/Oslo"
     groups:
-      gradle-wrapper:
+      min-side-catalog:
         patterns:
-          - "gradle-wrapper"
-        exclude-patterns:
-          - "no.nav.tms.*"
-      dependency-updates:
+          - "no.nav.tms:tms-dependency-admin:*"
+      gradle-major:
         patterns:
           - "*"
-        exclude-patterns:
-          - "gradle-wrapper"
-          - "no.nav.tms.*"
-      min-side-libraries:
-        patterns:
-          - "no.nav.tms.common:*"
-          - "no.nav.tms.kafka:*"
-          - "no.nav.tms.token.support:*"
+        update-types:
+          - "major"
+    labels:
+      - gradle-dependency
+      - tms-backend
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
