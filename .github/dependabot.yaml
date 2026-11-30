@@ -34,11 +34,9 @@ updates:
       min-side-catalog:
         patterns:
           - "no.nav.tms:tms-dependency-admin:*"
-      gradle-major:
+      gradle-wrapper:
         patterns:
-          - "*"
-        update-types:
-          - "major"
+          - "gradle-wrapper"
     labels:
       - gradle-dependency
       - tms-backend
