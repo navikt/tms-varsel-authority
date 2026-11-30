@@ -31,3 +31,9 @@ updates:
           - "no.nav.tms.common:*"
           - "no.nav.tms.kafka:*"
           - "no.nav.tms.token.support:*"
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      time: "08:00"
+      timezone: "Europe/Oslo"
