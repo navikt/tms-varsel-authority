@@ -21,3 +21,4 @@ jobs:
           merge-method: squash
           auto-approve: 'false'
           minimum-age-of-pr: '1'
+          semver-filter: 'patch, minor'
